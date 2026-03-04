@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+	<title>RFC</title>
+	<meta charset="utf-8">
+	<link rel="stylesheet" type="text/css" href="style.css">
+
+</head>
+<body>
+
+	<div id="titulo">
+
+		<h1>Calcula tu RFC</h1>
+
+	</div>
+
+	<div id="d_form" class="contenido">
+
+	<form name="formulario" id="form" method="post" action="rfc">
+
+	<div id="d_nombre">
+
+	<label>Nombres: </label>
+
+	<input type="text" name="nombre" id="nombre" placeholder="Ingrese nombre" size="20" />
+
+	</div>
+
+	<div id="d_apaterno">
+
+	<label>Apellido paterno: </label>	
+
+	<input type="text" name="paterno" id="paterno" placeholder="Apellido paterno" maxlength="15">
+
+	</div>
+	
+	<div id="d_amaterno">
+
+	<label>Apellido materno: </label>
+
+	<input type="text" name="materno" id="materno" placeholder="Apellido materno" size="15" />
+
+	</div>
+
+	<div id="d_fecha">
+
+		<h3>Fecha de nacimiento</h3>
+
+		<div id="d_campos_nac">
+
+		<label>Dia: </label>
+		
+		<input type="text" name="dia" maxlength="2" size="4" placeholder="1">
+
+
+		<label>Pais: </label>
+
+		<select name="mes" id="mes">
+
+			<option value="01">Enero</option>
+			<option value="02">Febrero</option>
+			<option value="03">Marzo</option>
+			<option value="04">Abril</option>
+			<option value="05">Mayo</option>
+			<option value="06">Junio</option>
+			<option value="07">Julio</option>
+			<option value="08">Agosto</option>
+			<option value="09">Septiembre</option>
+			<option value="10">Octubre</option>
+			<option value="11">Noviembre</option>
+			<option value="12">Diciembre</option>
+
+		</select>
+
+		<label>Año: </label>
+		<input type="text" name="anio" id="anio" maxlength="4" size="10" placeholder="1900">
+
+		</div>
+
+	</div>
+
+	<div id="Botones">
+
+	<input type="submit" name="Enviar" id="enviar" value="Enviar"/>
+	<input type="reset" name="Borrar" id="reset" value="Limpiar campos"/>
+
+	</div>
+
+	</form>
+
+	</div>
+
+</body>
+
+</html>
